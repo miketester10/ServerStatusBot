@@ -1,4 +1,3 @@
-EOF'
 #!/bin/bash
 set -e
 
